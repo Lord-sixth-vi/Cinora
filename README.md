@@ -49,6 +49,9 @@
 - 🎯 Pick your topics (or type your own, Hindi and Hinglish too), block the rest, and ask "Why am I seeing this?" on any video
 - 😌 Mood chips on Home: Chill, Learn, Laugh, Music, Long watch
 - ⏱️ "I've got 10 minutes": Home shows only what fits
+- 📌 **Your topics lead Home**, and "Only my topics" shows nothing else
+- ▶️ Autoplay on Home: the video in the middle plays muted, tap to keep watching
+- ⚡ A Shorts tab, swipe cards (Watch later or Not interested) and 🎙️ voice search
 
 ### 🕹️ The player
 - 👆 Press and hold for **2x**, then slide up or down for **1.5x · 2x · 2.5x · 3x**. Lectures, meet your match.
@@ -64,6 +67,8 @@
 - 📻 Radio mode, a queue you can drag around, and dual subtitles in two languages at once
 - ✂️ Clip a moment as a short video or GIF and share it
 - 🌙 Bedtime mode: warmer colours, softer sound and a sleep timer at night
+- 🫧 Floating bubble player over other apps, and a layout that fits split screen
+- 🔤 Subtitle style: size, colour, background and position
 
 ### 📥 Downloads and Library
 - ⬇️ Save single videos or whole playlists, at the quality you choose, up to 8K
@@ -94,6 +99,7 @@
 
 ### 🔋 Kind to every phone
 - 🐢➡️🐇 **Lite mode** turns off the eye candy so older phones run like new ones
+- 📶 **Made for weak networks:** starts at a lower quality and sharpens as the signal improves; Home opens even offline
 - 🎨 Colour themes, and Home as big cards, a compact list or a grid
 - 🔄 Updates itself: one tap, done, your settings stay put
 
@@ -107,7 +113,7 @@ Needs **Android 7.0 or newer**.
 
 ## 🔄 Updates
 
-Cinora checks for new versions when it opens. When one's out, you'll see what's new. Tap **Update** and it installs right over the old one; your settings stay exactly where you left them. Don't want automatic checks? Turn them off in **Settings → About**.
+Cinora checks for new versions when it opens, and once a day in the background with a notification. When one's out, you'll see what's new. Tap **Update** and it installs right over the old one; your settings stay exactly where you left them. Don't want automatic checks? Turn them off in **Settings → About**.
 
 ## 🏷️ Version history
 
@@ -115,6 +121,7 @@ Every Cinora version gets a codename, because "1.0" alone felt a bit lonely.
 
 | Version | Codename | Highlights |
 |---|---|---|
+| 1.2 | 🌊 Cascade | Your topics lead Home, made for weak networks, autoplay on Home, Shorts tab, bubble player, voice search, swipe cards and subtitle style |
 | 1.1 | 🌸 Bloom | Recommendations you control, colour themes, Binge Buddy, Radio mode, Clip and share, Incognito, App lock and Kids lock, more Together mode, faster downloads |
 | 1.0 | 🌅 Aurora | The very first one: YouTube, a player up to 8K, downloads, Library, Together mode, Study mode, privacy, Lite mode and self-updates |
 
