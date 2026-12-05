@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "anime",
+      "name": "Anime pack",
+      "description": "Glowing orange and purple looks for anime nights: crescent moons, eclipses and more.",
+      "version": 1,
+      "forTypes": [
+        "anime"
+      ],
+      "minApp": 0,
+      "accent": "#FF8A3D",
+      "sliders": [
+        {
+          "id": "crescent",
+          "name": "Crescent Flame",
+          "sub": "Glowing crescent moons on the edges",
+          "renderer": "crescent",
+          "brightColor": "#FF9A3C",
+          "volumeColor": "#A066FF",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "eclipse",
+          "name": "Eclipse",
+          "sub": "A ring of light around a dark eclipse",
+          "renderer": "eclipse",
+          "brightColor": "#FFA94D",
+          "volumeColor": "#9B5CFF",
+          "params": {
+            "glow": 1.0
+          }
+        }
+      ],
+      "ambiences": [],
+      "size": 435,
+      "url": "https://raw.githubusercontent.com/Lord-sixth-vi/Cinora/packs/anime.zip"
+    }
+  ]
+}
