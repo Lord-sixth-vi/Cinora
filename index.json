@@ -4,8 +4,8 @@
     {
       "id": "anime",
       "name": "Anime pack",
-      "description": "Glowing orange and purple looks for anime nights: crescent moons, eclipses and more.",
-      "version": 1,
+      "description": "Glowing orange and purple looks for anime nights: crescent moons, eclipses, fans, spirit beasts and more.",
+      "version": 2,
       "forTypes": [
         "anime"
       ],
@@ -33,10 +33,82 @@
           "params": {
             "glow": 1.0
           }
+        },
+        {
+          "id": "fans",
+          "name": "Fan Blades",
+          "sub": "Fans that open blade by blade",
+          "renderer": "fans",
+          "brightColor": "#FFA53D",
+          "volumeColor": "#A15CFF",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "beasts",
+          "name": "Spirit Beasts",
+          "sub": "A fire fox and a shadow wolf",
+          "renderer": "beasts",
+          "brightColor": "#FF9A3C",
+          "volumeColor": "#A066FF",
+          "params": {
+            "glow": 1.0,
+            "artCx": 0.558,
+            "artCx2": 0.478,
+            "artCy": 0.595,
+            "artR": 0.232
+          },
+          "brightArt": "fox.webp",
+          "volumeArt": "wolf.webp"
+        },
+        {
+          "id": "orbital",
+          "name": "Eclipse Orbital",
+          "sub": "Thin orbits with a glowing planet",
+          "renderer": "orbital",
+          "brightColor": "#FFA94D",
+          "volumeColor": "#A970FF",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "aura",
+          "name": "Aura Wave",
+          "sub": "Wings of light that open as it rises",
+          "renderer": "aura",
+          "brightColor": "#FFA94D",
+          "volumeColor": "#A066FF",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "halo",
+          "name": "Dual Halo",
+          "sub": "A ticking ring of light",
+          "renderer": "halo",
+          "brightColor": "#FFA53D",
+          "volumeColor": "#A15CFF",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "precision",
+          "name": "Precision Arc",
+          "sub": "A gauge from 0 to 100",
+          "renderer": "precision",
+          "brightColor": "#FFA94D",
+          "volumeColor": "#A970FF",
+          "params": {
+            "glow": 0.9
+          }
         }
       ],
       "ambiences": [],
-      "size": 435,
+      "size": 129724,
       "url": "https://raw.githubusercontent.com/Lord-sixth-vi/Cinora/packs/anime.zip"
     }
   ]
