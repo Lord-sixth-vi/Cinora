@@ -4,8 +4,8 @@
     {
       "id": "anime",
       "name": "Anime pack",
-      "description": "Glowing orange and purple looks for anime nights: crescent moons, eclipses, fans, spirit beasts and more.",
-      "version": 2,
+      "description": "Glowing orange and purple looks for anime: 8 volume and brightness styles, 3 seek bars and 2 ambiences.",
+      "version": 3,
       "forTypes": [
         "anime"
       ],
@@ -107,8 +107,53 @@
           }
         }
       ],
-      "ambiences": [],
-      "size": 129724,
+      "ambiences": [
+        {
+          "id": "moonsakura",
+          "name": "Moonlit Sakura",
+          "sub": "Cherry blossoms under a big moon",
+          "renderer": "moonsakura",
+          "colors": [
+            "#FF8A3D",
+            "#9B5CFF",
+            "#FFC7DA"
+          ]
+        },
+        {
+          "id": "spiritflames",
+          "name": "Spirit Flames",
+          "sub": "Orange and purple embers rising",
+          "renderer": "spiritflames",
+          "colors": [
+            "#FF8A3D",
+            "#9B5CFF"
+          ]
+        }
+      ],
+      "seekbars": [
+        {
+          "id": "crystal",
+          "name": "Crystal Wave",
+          "renderer": "crystalwave",
+          "from": "#FF9A3C",
+          "to": "#9B5CFF"
+        },
+        {
+          "id": "ember",
+          "name": "Ember Trail",
+          "renderer": "ember",
+          "from": "#FFB347",
+          "to": "#FF5A3C"
+        },
+        {
+          "id": "sakura",
+          "name": "Sakura",
+          "renderer": "sakura",
+          "from": "#FFB3CC",
+          "to": "#B57BFF"
+        }
+      ],
+      "size": 129944,
       "url": "https://raw.githubusercontent.com/Lord-sixth-vi/Cinora/packs/anime.zip"
     }
   ]
