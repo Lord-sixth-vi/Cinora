@@ -4,8 +4,8 @@
     {
       "id": "anime",
       "name": "Anime pack",
-      "description": "Glowing orange and purple looks for anime: 8 volume and brightness styles, 3 seek bars and 2 ambiences.",
-      "version": 3,
+      "description": "Glowing orange and purple looks for anime: 11 volume and brightness styles, 5 seek bars and 4 ambiences.",
+      "version": 4,
       "forTypes": [
         "anime"
       ],
@@ -105,6 +105,39 @@
           "params": {
             "glow": 0.9
           }
+        },
+        {
+          "id": "katana",
+          "name": "Katana Slash",
+          "sub": "A glowing blade along the edge",
+          "renderer": "katana",
+          "brightColor": "#FF9A3C",
+          "volumeColor": "#A066FF",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "torii",
+          "name": "Torii Gate",
+          "sub": "A shrine gate that fills with light",
+          "renderer": "torii",
+          "brightColor": "#FFA94D",
+          "volumeColor": "#A970FF",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "chakra",
+          "name": "Chakra Swirl",
+          "sub": "A spiral of energy",
+          "renderer": "chakra",
+          "brightColor": "#FFA53D",
+          "volumeColor": "#9B5CFF",
+          "params": {
+            "glow": 1.0
+          }
         }
       ],
       "ambiences": [
@@ -124,6 +157,25 @@
           "name": "Spirit Flames",
           "sub": "Orange and purple embers rising",
           "renderer": "spiritflames",
+          "colors": [
+            "#FF8A3D",
+            "#9B5CFF"
+          ]
+        },
+        {
+          "id": "lanternfest",
+          "name": "Lantern Festival",
+          "sub": "Paper lanterns floating up",
+          "renderer": "lanternfest",
+          "colors": [
+            "#FF9A3C"
+          ]
+        },
+        {
+          "id": "rainytokyo",
+          "name": "Rainy Tokyo",
+          "sub": "Neon lights in the rain",
+          "renderer": "rainytokyo",
           "colors": [
             "#FF8A3D",
             "#9B5CFF"
@@ -151,10 +203,195 @@
           "renderer": "sakura",
           "from": "#FFB3CC",
           "to": "#B57BFF"
+        },
+        {
+          "id": "katana",
+          "name": "Katana",
+          "renderer": "katana",
+          "from": "#E6EAF0",
+          "to": "#FF9A3C"
+        },
+        {
+          "id": "lightning",
+          "name": "Lightning",
+          "renderer": "lightning",
+          "from": "#9FD8FF",
+          "to": "#A066FF"
         }
       ],
-      "size": 129944,
+      "size": 130197,
       "url": "https://raw.githubusercontent.com/Lord-sixth-vi/Cinora/packs/anime.zip"
+    },
+    {
+      "id": "movie",
+      "name": "Movie pack",
+      "description": "Cinema looks for films and trailers: 3 volume and brightness styles, 2 seek bars and 2 ambiences.",
+      "version": 1,
+      "forTypes": [
+        "movie"
+      ],
+      "minApp": 0,
+      "accent": "#E0B84C",
+      "sliders": [
+        {
+          "id": "reel",
+          "name": "Film Reel",
+          "sub": "A turning reel whose frames light up",
+          "renderer": "reel",
+          "brightColor": "#E0B84C",
+          "volumeColor": "#E05A4C",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "spotlight",
+          "name": "Golden Spotlight",
+          "sub": "A spotlight that opens wider",
+          "renderer": "spotlight",
+          "brightColor": "#FFD27A",
+          "volumeColor": "#FFB38A",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "imax",
+          "name": "IMAX Edge",
+          "sub": "Cinema light bars on the edge",
+          "renderer": "imax",
+          "brightColor": "#7FC8FF",
+          "volumeColor": "#E0B84C",
+          "params": {
+            "glow": 1.0
+          }
+        }
+      ],
+      "seekbars": [
+        {
+          "id": "filmstrip",
+          "name": "Film Strip",
+          "renderer": "filmstrip",
+          "from": "#E0B84C",
+          "to": "#E05A4C"
+        },
+        {
+          "id": "goldline",
+          "name": "Gold Line",
+          "renderer": "goldline",
+          "from": "#F6DC8A",
+          "to": "#C9962E"
+        }
+      ],
+      "ambiences": [
+        {
+          "id": "cinemahall",
+          "name": "Cinema Hall",
+          "sub": "A projector beam over the seats",
+          "renderer": "cinemahall",
+          "colors": [
+            "#B3261E"
+          ]
+        },
+        {
+          "id": "filmgrain",
+          "name": "Film Grain",
+          "sub": "Warm, flickering old film",
+          "renderer": "filmgrain",
+          "colors": [
+            "#6B5236"
+          ]
+        }
+      ],
+      "size": 680,
+      "url": "https://raw.githubusercontent.com/Lord-sixth-vi/Cinora/packs/movie.zip"
+    },
+    {
+      "id": "music",
+      "name": "Music pack",
+      "description": "Looks that move like music: 3 volume and brightness styles, 2 seek bars and 2 ambiences.",
+      "version": 1,
+      "forTypes": [
+        "music"
+      ],
+      "minApp": 0,
+      "accent": "#FF3D8B",
+      "sliders": [
+        {
+          "id": "equalizer",
+          "name": "Equalizer",
+          "sub": "Bars that dance with the level",
+          "renderer": "equalizer",
+          "brightColor": "#FFB347",
+          "volumeColor": "#FF3D8B",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "vinyl",
+          "name": "Vinyl",
+          "sub": "A spinning record and tone arm",
+          "renderer": "vinyl",
+          "brightColor": "#FFB347",
+          "volumeColor": "#38D9F5",
+          "params": {
+            "glow": 1.0
+          }
+        },
+        {
+          "id": "neonpulse",
+          "name": "Neon Pulse",
+          "sub": "A neon ring that beats",
+          "renderer": "neonpulse",
+          "brightColor": "#FFD23F",
+          "volumeColor": "#FF3D8B",
+          "params": {
+            "glow": 1.0
+          }
+        }
+      ],
+      "seekbars": [
+        {
+          "id": "waveform",
+          "name": "Waveform",
+          "renderer": "waveform",
+          "from": "#FF3D8B",
+          "to": "#38D9F5"
+        },
+        {
+          "id": "cassette",
+          "name": "Cassette",
+          "renderer": "cassette",
+          "from": "#B8835A",
+          "to": "#FF3D8B"
+        }
+      ],
+      "ambiences": [
+        {
+          "id": "neonclub",
+          "name": "Neon Club",
+          "sub": "Coloured beams sweeping",
+          "renderer": "neonclub",
+          "colors": [
+            "#FF3D8B",
+            "#7C4DFF",
+            "#38D9F5"
+          ]
+        },
+        {
+          "id": "eqwall",
+          "name": "Equalizer Wall",
+          "sub": "A wall of dancing bars",
+          "renderer": "eqwall",
+          "colors": [
+            "#FF3D8B",
+            "#38D9F5"
+          ]
+        }
+      ],
+      "size": 648,
+      "url": "https://raw.githubusercontent.com/Lord-sixth-vi/Cinora/packs/music.zip"
     }
   ]
 }
