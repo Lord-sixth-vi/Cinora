@@ -53,6 +53,8 @@
 - ▶️ Autoplay on Home: the video in the middle plays muted, tap to keep watching
 - ⚡ A Shorts tab, swipe cards (Watch later or Not interested) and 🎙️ voice search
 - 🧹 No repeats: every song shows once on Home and in Up next, not every re-upload
+- 💬 **All the comments**, like on YouTube: replies, pinned and ❤️ comments, and times you can tap to jump there
+- ⏯️ Continue watching picks up the videos you really left halfway
 
 ### 🕹️ The player
 - 👆 Press and hold for **2x**, then slide up or down for **1.5x · 2x · 2.5x · 3x**. Lectures, meet your match.
@@ -70,12 +72,15 @@
 - 🌙 Bedtime mode: warmer colours, softer sound and a sleep timer at night
 - 🪟 A layout that fits split screen
 - 🔤 Subtitle style: size, colour, background and position
+- 🎨 **Looks:** new sliders, seek bars and scenes behind the player, all on one page, with a 🎲 Random mix
+- 👀 **Smart pause** (Experimental Lab): look away and the video waits, look back and it plays. Uses the front camera on your phone only; nothing is recorded
 
 ### 📥 Downloads and Library
 - ⬇️ Save single videos or whole playlists, at the quality you choose, up to 8K
 - 📚 History, saved videos, playlists and backup, all on your phone
 - 📲 Bring your channels: import subscriptions from YouTube (Google Takeout), or your whole NewPipe or Flow backup, no sign-in
-- 🍿 Binge Buddy keeps a whole series in order, episode 1 to the last, and adds new episodes by itself
+- 🍿 **Binge Buddy** finds a whole series in order, and when you finish an episode the next one downloads by itself. Same channel, same language, never a random video
+- 📥 **Smart downloads:** new videos from your channels download by themselves, on Wi-Fi or mobile data, and downloads resume when the connection comes back
 - 🔍 Search your library, group your subscriptions, and let Watch later clean itself
 - 🎁 Cinora Wrapped: your year in videos, made on your phone
 
@@ -122,6 +127,7 @@ Every Cinora version gets a codename, because "1.0" alone felt a bit lonely.
 
 | Version | Codename | Highlights |
 |---|---|---|
+| 1.3 | 🧪 Dopamine | Looks with a Random mix, a smarter Binge Buddy, all the comments, smoother playback, smart downloads, Smart pause, tidier Settings |
 | 1.2 | 🌊 Cascade | Your topics lead Home, made for weak networks, autoplay on Home, no repeats, Shorts tab, voice search, swipe cards and subtitle style |
 | 1.1 | 🌸 Bloom | Recommendations you control, colour themes, Binge Buddy, Radio mode, Clip and share, Incognito, App lock and Kids lock, more Together mode, faster downloads |
 | 1.0 | 🌅 Aurora | The very first one: YouTube, a player up to 8K, downloads, Library, Together mode, Study mode, privacy, Lite mode and self-updates |
