@@ -1,0 +1,8 @@
+# Never upload signing keys, passwords or local settings
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+local.properties
