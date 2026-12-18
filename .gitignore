@@ -6,3 +6,5 @@
 *.key
 .env
 local.properties
+youtube-patches/.gradle/
+youtube-patches/**/build/

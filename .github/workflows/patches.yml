@@ -1,0 +1,46 @@
+name: Build patches
+
+on:
+  push:
+    branches:
+      - 'patches-**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build patch bundle
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Build
+        working-directory: youtube-patches
+        run: ./gradlew :patches:buildAndroid --no-daemon --stacktrace
+
+      - name: Show output
+        run: ls -la youtube-patches/patches/build/libs/
+
+      - name: Upload test build
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -e
+          FILE=$(ls youtube-patches/patches/build/libs/*.mpp | head -1)
+          TAG="patches-test-${BRANCH}"
+          # A pre-release, so the app's latest release is never replaced by a patch build.
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" \
+            --title "Patch test build ($BRANCH)" \
+            --notes "Test build of the Cinora YouTube patches. Not for general use." \
+            --prerelease --latest=false
+          gh release upload "$TAG" "$FILE" --clobber
