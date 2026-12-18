@@ -1,0 +1,8 @@
+[versions]
+morphe-patcher = "2.9.0"
+#noinspection GradleDependency
+smali = "a68ae1212f"
+
+[libraries]
+# The Gradle plugin adds the dependency during the build, this declaration tells it the version.
+morphe-patcher = { module = "io.github.morpheapp:morphe-patcher", version.ref = "morphe-patcher" }
